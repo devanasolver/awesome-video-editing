@@ -85,6 +85,7 @@ Frameworks that render video from code, for repeatable and automated work.
 - [midrender/revideo](https://github.com/midrender/revideo) ![stars](https://img.shields.io/github/stars/midrender/revideo?style=flat&label=%E2%98%85) - Create videos with code, in TypeScript. _(MIT)_
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) ![stars](https://img.shields.io/github/stars/motion-canvas/motion-canvas?style=flat&label=%E2%98%85) - Animate with TypeScript generators and preview in a browser editor. _(MIT)_
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ![stars](https://img.shields.io/github/stars/remotion-dev/remotion?style=flat&label=%E2%98%85) - Make videos with React. Source-available: free for individuals and small teams, company license for larger for-profit teams. _(Remotion License)_
+- [soler-yang/webcodecs-audio-visualizer-starter](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) ![stars](https://img.shields.io/github/stars/soler-yang/webcodecs-audio-visualizer-starter?style=flat&label=%E2%98%85) - Zero-dependency browser WebCodecs audio visualizer starter encoding deterministic MP4 music videos and straight-alpha MOV overlays locally (by the author). _(MIT)_
 - [Zulko/moviepy](https://github.com/Zulko/moviepy) ![stars](https://img.shields.io/github/stars/Zulko/moviepy?style=flat&label=%E2%98%85) - Video editing with Python scripts: cuts, concatenation, titles and effects. _(MIT)_
 
 ## Agent skills for video
@@ -297,9 +298,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). One entry per pull request, plain words,
 ## About
 
 Maintained by [@devanasolver](https://github.com/devanasolver). Listings follow the rules in CONTRIBUTING.
-
-
-
-## Sponsor me
-
-If this list is useful, [buy me a coffee](https://buymeacoffee.com/isaac49).
