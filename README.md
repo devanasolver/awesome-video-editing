@@ -93,6 +93,7 @@ SKILL.md style packs and agent toolkits for editing and making video. Read the s
 
 - [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) ![stars](https://img.shields.io/github/stars/calesthio/OpenMontage?style=flat&label=%E2%98%85) - Agentic video production system with 144 SKILL.md files and many tools. _(AGPL-3.0)_
 - [howseen-ai/claude-motion-design](https://github.com/howseen-ai/claude-motion-design) ![stars](https://img.shields.io/github/stars/howseen-ai/claude-motion-design?style=flat&label=%E2%98%85) - Skill for motion design videos in pure code: HTML, Playwright and ffmpeg. _(MIT)_
+- [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin) ![stars](https://img.shields.io/github/stars/klingai-tech/claude-plugin?style=flat&label=%E2%98%85) - Official Kling AI SKILL.md pack and remote OAuth 2.1 MCP plugin for video, image and motion generation; generation tools use paid Kling credits (by the author). _(MIT)_
 - [kmilo93sd/agent-video-editor](https://github.com/kmilo93sd/agent-video-editor) ![stars](https://img.shields.io/github/stars/kmilo93sd/agent-video-editor?style=flat&label=%E2%98%85) - Editing judgment for agents: pacing, cuts, captions, audio, color and thumbnails. _(MIT)_
 - [konradre/video-production-skills](https://github.com/konradre/video-production-skills) ![stars](https://img.shields.io/github/stars/konradre/video-production-skills?style=flat&label=%E2%98%85) - Skills for making video from generated footage, from pre-production to finishing (15 SKILL.md files). _(MIT)_
 - [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) ![stars](https://img.shields.io/github/stars/kurbaitaev/ghost-editor?style=flat&label=%E2%98%85) - Skill for talking-head reels: captions, motion scenes and style presets. _(MIT)_
@@ -297,9 +298,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). One entry per pull request, plain words,
 ## About
 
 Maintained by [@devanasolver](https://github.com/devanasolver). Listings follow the rules in CONTRIBUTING.
-
-
-
-## Sponsor me
-
-If this list is useful, [buy me a coffee](https://buymeacoffee.com/isaac49).

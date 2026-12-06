@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added `klingai-tech/claude-plugin` under Agent skills for video (`skills`).
+
 ## 2026-10-18
 
 - First version: 86 verified repos in 12 categories and 36 free asset sources in 7 categories.
