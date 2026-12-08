@@ -686,5 +686,13 @@
     "license": "none",
     "verified": "2026-10-18",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "fredabila/vidmoat-skill",
+    "category": "skills",
+    "description": "Editing craft manual (by the author) for AI agents driving the hosted Vidmoat AI video editor over MCP: pacing, captions, motion, sound design and reviewing the saved edit.",
+    "license": "CC-BY-4.0",
+    "verified": "2026-12-08",
+    "last_commit": "2026-09-16"
   }
 ]
