@@ -686,5 +686,13 @@
     "license": "none",
     "verified": "2026-10-18",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "thuhuyen20009l-arch/pro-video-studio",
+    "category": "code",
+    "description": "Ten-lesson course on producing video with FFmpeg and Python, from brief and storyboard to subtitles and measurable QA. Includes an AGENTS.md so coding agents can follow the workflow (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-16",
+    "last_commit": "2026-12-16"
   }
 ]
