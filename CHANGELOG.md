@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add thuhuyen20009l-arch/pro-video-studio (category `code`, by the author).
+
 ## 2026-10-18
 
 - First version: 86 verified repos in 12 categories and 36 free asset sources in 7 categories.
