@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Maestro MCP for captioning existing video and retrieving the rendered task.
+
 ## 2026-10-18
 
 - First version: 86 verified repos in 12 categories and 36 free asset sources in 7 categories.

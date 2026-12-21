@@ -108,6 +108,7 @@ SKILL.md style packs and agent toolkits for editing and making video. Read the s
 
 Speech to text, subtitle tools and text to speech for voice-overs.
 
+- [AceDataCloud/MaestroMCP](https://github.com/AceDataCloud/MaestroMCP) ![stars](https://img.shields.io/github/stars/AceDataCloud/MaestroMCP?style=flat&label=%E2%98%85) - Adds captions to supplied video and retrieves the render by task ID through a metered API. (by the author) _(MIT)_
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) ![stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=flat&label=%E2%98%85) - Whisper in plain C/C++. Runs fast on CPU without Python. _(MIT)_
 - [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) ![stars](https://img.shields.io/github/stars/idiap/coqui-ai-TTS?style=flat&label=%E2%98%85) - Maintained fork of the Coqui TTS toolkit for text-to-speech. _(MPL-2.0)_
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) ![stars](https://img.shields.io/github/stars/m-bain/whisperX?style=flat&label=%E2%98%85) - Whisper with word-level timestamps and speaker labels. Good for caption timing. _(BSD-2-Clause)_
