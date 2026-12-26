@@ -312,6 +312,14 @@
     "last_commit": "2026-09-26"
   },
   {
+    "repo": "huanghe0932-rgb/superstorm-subtitle",
+    "category": "speech",
+    "description": "Merge LRC and SRT lines with matching start times, remove repeats and trim overlaps offline (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-26",
+    "last_commit": "2026-12-26"
+  },
+  {
     "repo": "SubtitleEdit/subtitleedit",
     "category": "speech",
     "description": "Subtitle editor for Windows with sync tools, OCR and many formats.",

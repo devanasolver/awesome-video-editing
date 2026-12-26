@@ -109,6 +109,7 @@ SKILL.md style packs and agent toolkits for editing and making video. Read the s
 Speech to text, subtitle tools and text to speech for voice-overs.
 
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) ![stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=flat&label=%E2%98%85) - Whisper in plain C/C++. Runs fast on CPU without Python. _(MIT)_
+- [huanghe0932-rgb/superstorm-subtitle](https://github.com/huanghe0932-rgb/superstorm-subtitle) ![stars](https://img.shields.io/github/stars/huanghe0932-rgb/superstorm-subtitle?style=flat&label=%E2%98%85) - Merge LRC and SRT lines with matching start times, remove repeats and trim overlaps offline (by the author). _(MIT)_
 - [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) ![stars](https://img.shields.io/github/stars/idiap/coqui-ai-TTS?style=flat&label=%E2%98%85) - Maintained fork of the Coqui TTS toolkit for text-to-speech. _(MPL-2.0)_
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) ![stars](https://img.shields.io/github/stars/m-bain/whisperX?style=flat&label=%E2%98%85) - Whisper with word-level timestamps and speaker labels. Good for caption timing. _(BSD-2-Clause)_
 - [modelscope/FunClip](https://github.com/modelscope/FunClip) ![stars](https://img.shields.io/github/stars/modelscope/FunClip?style=flat&label=%E2%98%85) - Transcribes video, makes subtitles and clips by text selection. Local web UI. _(MIT)_
