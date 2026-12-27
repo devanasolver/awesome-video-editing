@@ -253,6 +253,7 @@ Free fonts for titles and captions.
 
 Vector icons, illustrations and animation files.
 
+- [ClearFrame OBS Overlays](https://bgrm.video/en/free-obs-overlays) - Transparent WebM countdowns and AI-generated backgrounds for streams and video edits (by the author). _License: Streams, client edits and published videos without credit. Do not resell or redistribute the asset pack. [Terms](https://bgrm.video/en/free-obs-overlays#usage)_
 - [LottieFiles Free Animations](https://lottiefiles.com/free-animations) - Free Lottie animations. _License: Lottie Simple License, attribution encouraged. [Terms](https://lottiefiles.com/page/license)_
 - [Lucide](https://lucide.dev/) - Open-source icon set. _License: ISC. [Terms](https://lucide.dev/license)_
 - [Material Design Icons](https://github.com/google/material-design-icons) - Google's icon set. _License: Apache-2.0. [Terms](https://github.com/google/material-design-icons)_

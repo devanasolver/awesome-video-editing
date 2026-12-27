@@ -322,5 +322,14 @@
     "license": "Mixkit Video Templates Free License",
     "license_url": "https://mixkit.co/license/",
     "verified": "2026-10-18"
+  },
+  {
+    "name": "ClearFrame OBS Overlays",
+    "url": "https://bgrm.video/en/free-obs-overlays",
+    "category": "graphics",
+    "description": "Transparent WebM countdowns and AI-generated backgrounds for streams and video edits (by the author).",
+    "license": "Streams, client edits and published videos without credit. Do not resell or redistribute the asset pack",
+    "license_url": "https://bgrm.video/en/free-obs-overlays#usage",
+    "verified": "2026-12-27"
   }
 ]
