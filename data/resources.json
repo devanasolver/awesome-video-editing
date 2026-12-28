@@ -297,6 +297,15 @@
     "verified": "2026-10-18"
   },
   {
+    "name": "Horrd",
+    "url": "https://horrd.com/packs/",
+    "category": "textures",
+    "description": "CC0 plant, chair and cookware models in GLB packs for dressing 3D scenes (by the author).",
+    "license": "CC0 1.0, attribution optional",
+    "license_url": "https://horrd.com/about/",
+    "verified": "2026-12-28"
+  },
+  {
     "name": "Poly Haven",
     "url": "https://polyhaven.com/",
     "category": "textures",

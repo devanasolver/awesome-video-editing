@@ -265,6 +265,7 @@ Vector icons, illustrations and animation files.
 Materials and environments for 3D and compositing work.
 
 - [ambientCG](https://ambientcg.com/) - PBR materials, HDRIs and 3D models. _License: CC0. [Terms](https://ambientcg.com/license)_
+- [Horrd](https://horrd.com/packs/) - CC0 plant, chair and cookware models in GLB packs for dressing 3D scenes (by the author). _License: CC0 1.0, attribution optional. [Terms](https://horrd.com/about/)_
 - [Poly Haven](https://polyhaven.com/) - HDRIs, textures and 3D models. _License: CC0. [Terms](https://polyhaven.com/license)_
 
 ## Editing templates
