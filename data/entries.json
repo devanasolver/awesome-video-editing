@@ -512,6 +512,14 @@
     "last_commit": "2026-10-17"
   },
   {
+    "repo": "libi-dev/spliceprobe",
+    "category": "tools",
+    "description": "Compares two ffprobe reports before joining clips and shows changes in video size, audio settings and stream order (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-31",
+    "last_commit": "2026-12-31"
+  },
+  {
     "repo": "obsproject/obs-studio",
     "category": "screen",
     "description": "Recording and live streaming. The standard free tool for screen capture.",
