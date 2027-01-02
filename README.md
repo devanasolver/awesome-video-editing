@@ -159,6 +159,7 @@ Capture your screen or stream.
 
 - [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity) ![stars](https://img.shields.io/github/stars/alyssaxuu/screenity?style=flat&label=%E2%98%85) - Free screen recorder as a browser extension, no time limits. _(GPL-3.0)_
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap) ![stars](https://img.shields.io/github/stars/CapSoftware/Cap?style=flat&label=%E2%98%85) - Open-source screen recorder with sharing (Loom alternative). _(check repo)_
+- [CoderPiyush07/glide](https://github.com/CoderPiyush07/glide) ![stars](https://img.shields.io/github/stars/CoderPiyush07/glide?style=flat&label=%E2%98%85) - Windows screen recorder/editor with auto-zoom on clicks, a smoothed cursor and offline English captions. Free, no watermark (by the author). _(MIT)_
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio) ![stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=flat&label=%E2%98%85) - Recording and live streaming. The standard free tool for screen capture. _(GPL-2.0)_
 - [ShareX/ShareX](https://github.com/ShareX/ShareX) ![stars](https://img.shields.io/github/stars/ShareX/ShareX?style=flat&label=%E2%98%85) - Windows tool for screenshots and screen recording. _(GPL-3.0)_
 
